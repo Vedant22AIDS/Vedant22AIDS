@@ -7,11 +7,17 @@
 
 - Currently working on DataBits — an AI-powered data-preprocessing platform built with React, Tailwind CSS, TypeScript, Flask, and Python. **DataBits**
 
-- 📫 How to reach me **vedantunawane12396@gmail.com**
+-  How to reach me **vedantunawane12396@gmail.com**
 
-- ⚡ Fun fact **“I enjoy exploring the ‘what ifs’ of AI and seeing what it can create next.**
+- “I’m looking to collaborate on AI/ML projects that push the boundaries of technology and solve real-world problems.
 
-<h3 align="left">Connect with me:</h3>
+- “I’m currently learning Agentic AI — building intelligent systems that can plan, act, and make decisions autonomously.”
+
+- “Ask me about AI, Machine Learning, and cutting-edge tech trends.”
+
+- Fun fact **“I enjoy exploring the ‘what ifs’ of AI and seeing what it can create next.**
+
+
 <p align="left">
 </p>
 
@@ -22,4 +28,4 @@
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vedant22aids&show_icons=true&locale=en" alt="vedant22aids" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vedant22aids&" alt="vedant22aids" /></p>
+
